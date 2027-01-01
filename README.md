@@ -1,6 +1,6 @@
 # Open Models Data
 
-Memory needs, licenses and sources for 67 open-weight AI models (text, image, video and audio), and 61 GPUs with their memory and launch prices. Every row links to its source and has the date it was checked.
+Memory needs, licenses and sources for 69 open-weight AI models (text, image, video and audio), and 61 GPUs with their memory and launch prices. Every row links to its source and has the date it was checked.
 
 This is the data behind [Open Models Now](https://openmodelsnow.com/en/), a site in English and Japanese that lists AI models you can run on your own hardware.
 
@@ -12,8 +12,8 @@ Each table comes as JSON and CSV with the same content.
 
 | File | Rows | What it holds |
 |---|---:|---|
-| `data/models` | 67 | Models: size, memory, smallest GPU that fits, commercial use, license, sources |
-| `data/quantizations` | 246 | Quantized versions of those models, with file sizes |
+| `data/models` | 69 | Models: size, memory, smallest GPU that fits, commercial use, license, sources |
+| `data/quantizations` | 254 | Quantized versions of those models, with file sizes |
 | `data/gpus` | 61 | GPUs: memory, power, launch price, sources |
 
 ## How the memory numbers work
@@ -62,7 +62,7 @@ Found a mistake? Open an issue here or use the [contact form](https://openmodels
 
 ## 日本語
 
-自分のパソコンやサーバーで動かせる生成AIモデル67個の、必要なメモリ・ライセンス・出典と、GPU 61個のメモリ・発売時の価格をまとめたデータです。サイト「[Open Models Now](https://openmodelsnow.com/)」で使っているものと同じです。1行ずつ、出典のリンクと確認した日が付いています。
+自分のパソコンやサーバーで動かせる生成AIモデル69個の、必要なメモリ・ライセンス・出典と、GPU 61個のメモリ・発売時の価格をまとめたデータです。サイト「[Open Models Now](https://openmodelsnow.com/)」で使っているものと同じです。1行ずつ、出典のリンクと確認した日が付いています。
 
 - 形式はJSONとCSVで、中身は同じです。
 - `memory_basis` が `calculated` の数字は、ファイルの大きさから計算した目安です。実際に動かして確かめたものではありません。
