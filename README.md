@@ -2,7 +2,7 @@
 
 Memory needs, licenses and sources for 67 open-weight AI models (text, image, video and audio), and 61 GPUs with their memory and launch prices. Every row links to its source and has the date it was checked.
 
-This is the data behind [Open Models Now](https://openmodelsnow.com/), a Japanese site that lists AI models you can run on your own hardware. The site is in Japanese; the data here uses English field names.
+This is the data behind [Open Models Now](https://openmodelsnow.com/en/), a site in English and Japanese that lists AI models you can run on your own hardware.
 
 [日本語の説明](#日本語)
 
@@ -44,6 +44,7 @@ Each table comes as JSON and CSV with the same content.
 - `commercial_use`: `yes`, `conditional` or `no`. This is a summary, not legal advice. Read the license before you rely on it.
 - `by_maker`: `true` if the quantized version comes from the maker of the model. Other versions are up to three per model, chosen by number of likes on Hugging Face.
 - `launch_price_usd`: the US suggested retail price the maker announced at launch, before tax, for the lowest-priced version. It is not a current price. Empty if no official price was found. The Radeon AI PRO R9700 price is from AMD's product page as of October 2025.
+- `page`: the model's page on the site, in Japanese. For the English page, add `/en` after the domain.
 
 ## License
 
@@ -55,7 +56,7 @@ The license covers this data only. Each model has its own license. Company, prod
 
 ## Corrections
 
-Found a mistake? Open an issue here. Please include a link to an official source.
+Found a mistake? Open an issue here or use the [contact form](https://openmodelsnow.com/en/contact/?type=error). Please include a link to an official source.
 
 ---
 
