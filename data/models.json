@@ -1153,6 +1153,31 @@
   "page": "https://openmodelsnow.com/models/nemotron-cascade-3/"
  },
  {
+  "id": "nemotron-labs-dory-2-0-4b",
+  "name": "Nemotron Labs Dory2.0 4B",
+  "maker": "NVIDIA",
+  "modality": "text",
+  "extra_inputs": [],
+  "released": "2026-12-22",
+  "release_date_confirmed": true,
+  "params_b": 4,
+  "active_params_b": null,
+  "context_tokens_approx": 260000,
+  "file_size_gb": 8.2,
+  "memory_gb": 2.8,
+  "memory_basis": "calculated",
+  "memory_variant": "4-bit",
+  "smallest_gpu_gb": 8,
+  "commercial_use": "yes",
+  "license": "OpenMDW 1.1",
+  "sources": [
+   "https://research.nvidia.com/labs/nemotron/dory2.0/",
+   "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16"
+  ],
+  "checked": "2027-01-01",
+  "page": "https://openmodelsnow.com/models/nemotron-labs-dory-2-0-4b/"
+ },
+ {
   "id": "omnivoice",
   "name": "OmniVoice",
   "maker": "k2-fsa",
@@ -1568,6 +1593,31 @@
   ],
   "checked": "2026-12-31",
   "page": "https://openmodelsnow.com/models/sdxl-1-0/"
+ },
+ {
+  "id": "stem-fission",
+  "name": "Stem Fission",
+  "maker": "Meta",
+  "modality": "audio",
+  "extra_inputs": [],
+  "released": "2026-12-26",
+  "release_date_confirmed": false,
+  "params_b": 1.03,
+  "active_params_b": null,
+  "context_tokens_approx": null,
+  "file_size_gb": 4.1,
+  "memory_gb": 7,
+  "memory_basis": "maker_stated",
+  "memory_variant": "standard Large",
+  "smallest_gpu_gb": 8,
+  "commercial_use": "yes",
+  "license": "MIT",
+  "sources": [
+   "https://github.com/facebookresearch/stem-fission",
+   "https://huggingface.co/facebook/stem-fission"
+  ],
+  "checked": "2027-01-01",
+  "page": "https://openmodelsnow.com/models/stem-fission/"
  },
  {
   "id": "tinyasr",
