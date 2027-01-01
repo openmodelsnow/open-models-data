@@ -911,6 +911,36 @@
   "page": "https://openmodelsnow.com/models/ltx-2-5/"
  },
  {
+  "id": "minicpm-o-5-5",
+  "name": "MiniCPM-o 5.5",
+  "maker": "OpenBMB",
+  "modality": "text",
+  "extra_inputs": [
+   "image",
+   "video",
+   "audio"
+  ],
+  "released": "2026-12-29",
+  "release_date_confirmed": true,
+  "params_b": 35,
+  "active_params_b": 3,
+  "context_tokens_approx": 260000,
+  "file_size_gb": 71.9,
+  "memory_gb": 21.2,
+  "memory_basis": "calculated",
+  "memory_variant": "4-bit",
+  "smallest_gpu_gb": 32,
+  "commercial_use": "yes",
+  "license": "Apache 2.0",
+  "sources": [
+   "https://github.com/OpenBMB/MiniCPM-o",
+   "https://modelscope.cn/models/OpenBMB/MiniCPM-o-5_5",
+   "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+  ],
+  "checked": "2027-01-01",
+  "page": "https://openmodelsnow.com/models/minicpm-o-5-5/"
+ },
+ {
   "id": "minimax-h3-image",
   "name": "MiniMax-H3-Image",
   "maker": "MiniMax",

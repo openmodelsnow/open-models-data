@@ -1474,6 +1474,83 @@
   "checked": "2026-12-31"
  },
  {
+  "model_id": "minicpm-o-5-5",
+  "repo": "openbmb/MiniCPM-o-5_5-gguf",
+  "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-gguf",
+  "by_maker": true,
+  "format": "GGUF",
+  "min_size_gb": 15.5,
+  "max_size_gb": 36.9,
+  "size_4bit_gb": 21.2,
+  "checked": "2027-01-01"
+ },
+ {
+  "model_id": "minicpm-o-5-5",
+  "repo": "openbmb/MiniCPM-o-5_5-GPTQ",
+  "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-GPTQ",
+  "by_maker": true,
+  "format": "GPTQ",
+  "min_size_gb": 24.1,
+  "max_size_gb": 24.1,
+  "size_4bit_gb": null,
+  "checked": "2027-01-01"
+ },
+ {
+  "model_id": "minicpm-o-5-5",
+  "repo": "openbmb/MiniCPM-o-5_5-AWQ",
+  "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-AWQ",
+  "by_maker": true,
+  "format": "AWQ",
+  "min_size_gb": 24.1,
+  "max_size_gb": 24.1,
+  "size_4bit_gb": null,
+  "checked": "2027-01-01"
+ },
+ {
+  "model_id": "minicpm-o-5-5",
+  "repo": "openbmb/MiniCPM-o-5_5-int4",
+  "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4",
+  "by_maker": true,
+  "format": "int4",
+  "min_size_gb": 24.1,
+  "max_size_gb": 24.1,
+  "size_4bit_gb": null,
+  "checked": "2027-01-01"
+ },
+ {
+  "model_id": "minicpm-o-5-5",
+  "repo": "prithivMLmods/MiniCPM-o-5_5-GGUF",
+  "url": "https://huggingface.co/prithivMLmods/MiniCPM-o-5_5-GGUF",
+  "by_maker": false,
+  "format": "GGUF",
+  "min_size_gb": 13.7,
+  "max_size_gb": 38.1,
+  "size_4bit_gb": 21.2,
+  "checked": "2027-01-01"
+ },
+ {
+  "model_id": "minicpm-o-5-5",
+  "repo": "prithivMLmods/MiniCPM-o-5_5-NVFP4",
+  "url": "https://huggingface.co/prithivMLmods/MiniCPM-o-5_5-NVFP4",
+  "by_maker": false,
+  "format": "NVFP4",
+  "min_size_gb": 25.0,
+  "max_size_gb": 25.0,
+  "size_4bit_gb": null,
+  "checked": "2027-01-01"
+ },
+ {
+  "model_id": "minicpm-o-5-5",
+  "repo": "FP8Enjoyer/MiniCPM-o-5_5-Basalt",
+  "url": "https://huggingface.co/FP8Enjoyer/MiniCPM-o-5_5-Basalt",
+  "by_maker": false,
+  "format": "Basalt",
+  "min_size_gb": 22.2,
+  "max_size_gb": 23.5,
+  "size_4bit_gb": null,
+  "checked": "2027-01-01"
+ },
+ {
   "model_id": "minimax-h3-image",
   "repo": "Abiray/MiniMax-H3-Image-GGUF",
   "url": "https://huggingface.co/Abiray/MiniMax-H3-Image-GGUF",

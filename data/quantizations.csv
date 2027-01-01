@@ -133,6 +133,13 @@ ltx-2-5,Lightricks/LTX-2.5,https://huggingface.co/Lightricks/LTX-2.5,true,"INT8,
 ltx-2-5,unsloth/LTX-2.5-GGUF,https://huggingface.co/unsloth/LTX-2.5-GGUF,false,GGUF,8.5,22.8,13.6,2026-12-31
 ltx-2-5,realrebelai/LTX-2.5_GGUFs,https://huggingface.co/realrebelai/LTX-2.5_GGUFs,false,GGUF,8.8,23.6,15.1,2026-12-31
 ltx-2-5,joeygambino/LTX-2.5-Quantized,https://huggingface.co/joeygambino/LTX-2.5-Quantized,false,"GGUF, INT8 and others",7.9,22.7,14.2,2026-12-31
+minicpm-o-5-5,openbmb/MiniCPM-o-5_5-gguf,https://huggingface.co/openbmb/MiniCPM-o-5_5-gguf,true,GGUF,15.5,36.9,21.2,2027-01-01
+minicpm-o-5-5,openbmb/MiniCPM-o-5_5-GPTQ,https://huggingface.co/openbmb/MiniCPM-o-5_5-GPTQ,true,GPTQ,24.1,24.1,,2027-01-01
+minicpm-o-5-5,openbmb/MiniCPM-o-5_5-AWQ,https://huggingface.co/openbmb/MiniCPM-o-5_5-AWQ,true,AWQ,24.1,24.1,,2027-01-01
+minicpm-o-5-5,openbmb/MiniCPM-o-5_5-int4,https://huggingface.co/openbmb/MiniCPM-o-5_5-int4,true,int4,24.1,24.1,,2027-01-01
+minicpm-o-5-5,prithivMLmods/MiniCPM-o-5_5-GGUF,https://huggingface.co/prithivMLmods/MiniCPM-o-5_5-GGUF,false,GGUF,13.7,38.1,21.2,2027-01-01
+minicpm-o-5-5,prithivMLmods/MiniCPM-o-5_5-NVFP4,https://huggingface.co/prithivMLmods/MiniCPM-o-5_5-NVFP4,false,NVFP4,25.0,25.0,,2027-01-01
+minicpm-o-5-5,FP8Enjoyer/MiniCPM-o-5_5-Basalt,https://huggingface.co/FP8Enjoyer/MiniCPM-o-5_5-Basalt,false,Basalt,22.2,23.5,,2027-01-01
 minimax-h3-image,Abiray/MiniMax-H3-Image-GGUF,https://huggingface.co/Abiray/MiniMax-H3-Image-GGUF,false,GGUF,6.9,14.1,11.6,2026-12-31
 minimax-h3-image,unsloth/MiniMax-H3-Image-GGUF,https://huggingface.co/unsloth/MiniMax-H3-Image-GGUF,false,GGUF,7.7,22.0,12.7,2026-12-31
 minimax-h3-image,unsloth/MiniMax-H3-Image-FP8,https://huggingface.co/unsloth/MiniMax-H3-Image-FP8,false,"FP8, INT8",20.3,20.3,,2026-12-31
